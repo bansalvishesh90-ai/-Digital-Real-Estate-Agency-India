@@ -1,0 +1,14 @@
+
+> digital-estate-landing@0.1.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 50 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.99 kB │ gzip:  0.57 kB
+dist/assets/index-BKeAwy0I.css    5.64 kB │ gzip:  1.66 kB
+dist/assets/index-CIqVlKjY.js   151.09 kB │ gzip: 48.49 kB
+✓ built in 566ms
+exit: 0

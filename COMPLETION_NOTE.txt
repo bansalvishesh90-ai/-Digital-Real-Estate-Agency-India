@@ -1,0 +1,3 @@
+Job ID: Dy9sgVwxDqVK1BNMuOKP
+
+Summary: Responsive React landing page (Vite, React 18) with Header, Hero, PropertyList, PropertyCard, Registration and Footer components, built to the supplied copy, palette and layout references. Lint and build pass; Lighthouse (mobile, production preview) performance 100.

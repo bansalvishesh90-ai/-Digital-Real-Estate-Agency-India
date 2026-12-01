@@ -1,0 +1,5 @@
+
+> digital-estate-landing@0.1.0 lint
+> eslint src --ext .js,.jsx
+
+exit: 0

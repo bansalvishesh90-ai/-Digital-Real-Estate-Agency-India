@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P01",
+    "title": "Courtyard House",
+    "city": "Pune",
+    "details": "3 bedrooms \u00b7 142 m\u00b2",
+    "description": "A contemporary home with a shaded courtyard.",
+    "image": "/images/courtyard.webp"
+  },
+  {
+    "id": "P02",
+    "title": "Garden Residence",
+    "city": "Bengaluru",
+    "details": "2 bedrooms \u00b7 106 m\u00b2",
+    "description": "A light-filled residence with garden views.",
+    "image": "/images/garden.webp"
+  },
+  {
+    "id": "P03",
+    "title": "Terrace Apartment",
+    "city": "Hyderabad",
+    "details": "3 bedrooms \u00b7 128 m\u00b2",
+    "description": "A city apartment with a generous terrace.",
+    "image": "/images/terrace.webp"
+  }
+]

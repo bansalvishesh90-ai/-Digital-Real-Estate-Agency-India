@@ -1,0 +1,14 @@
+.footer {
+  padding: 24px 0 32px;
+}
+
+.footer__name {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.footer__tagline {
+  font-size: 15px;
+  color: var(--muted);
+}

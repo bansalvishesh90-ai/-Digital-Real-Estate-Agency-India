@@ -1,0 +1,12 @@
+ID,Environment,Expected,Actual,Status,Evidence
+T01,"375px, 320px",No horizontal overflow; menu and cards stack,No overflow at 375px; Menu toggles navigation; cards stack in one column,Pass,EVIDENCE/screenshot-375.png
+T02,768px,"Fluid layout, readable text and reachable controls","Two-column hero, three-card grid, form fields in a row; no overflow",Pass,EVIDENCE/screenshot-768.png
+T03,1440px,Hero and property grid match reference,Two-column hero and three-card grid match reference layout; cards also show full descriptions as specified,Pass,EVIDENCE/screenshot-1440.png
+T04,320px and 1024px,Fluid layout between target sizes,No horizontal overflow at 320px or 1024px,Pass,"EVIDENCE/screenshot-320.png, EVIDENCE/screenshot-1024.png"
+T05,Chrome,Navigation and all CTA anchors work,"Nav links, Explore properties and card CTAs reach the correct anchors",Pass,Automated Chrome run
+T06,Keyboard,"Menu, links and form usable with focus visible","Menu button operable, Escape closes it and returns focus; links and form reachable with visible focus ring",Pass,Automated Chrome run
+T07,Form,Empty and malformed inputs blocked; errors accessible,Empty and malformed values blocked; per-field errors linked with aria-describedby; first invalid field focused,Pass,Automated Chrome run
+T08,Form,Valid fictional data produces local review status only,Status shown: Interest details reviewed. No information has been sent. No non-GET requests made,Pass,Automated Chrome run
+T09,Assets,"All images WebP, load correctly and have alt text","All 5 images are WebP, load, have alt text and width/height; below-fold images lazy-loaded",Pass,Automated Chrome run
+T10,Build and lint,npm run build and npm run lint succeed; no console errors,Both succeed; no console errors or page errors,Pass,"EVIDENCE/lint.txt, EVIDENCE/build.txt"
+T11,Lighthouse,Production preview or deployed URL performance >=90; retain actual report,"Production preview, mobile profile: Performance 100",Pass,EVIDENCE/lighthouse-mobile.report.html
